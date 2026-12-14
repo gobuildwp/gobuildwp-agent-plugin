@@ -1,0 +1,46 @@
+# GoBuildWP
+
+GoBuildWP connects your AI coding agent to the WordPress sites you authorize in your GoBuildWP Cloud account. It works in Cursor and Google Antigravity.
+
+With it, the agent can create and edit posts and pages, work with supported page builders (Elementor, Bricks, Divi and more), manage WooCommerce catalog data, form and SEO settings, and check site health. Which operations are available depends on the integrations installed, licensed and enabled on each site.
+
+## What's included
+
+- **MCP server** `https://app.gobuildwp.com/mcp/agents` (OAuth sign-in, no API key to paste).
+- **Skills**
+  - `connect-first-site`: sign in, connect the first WordPress site and try a first safe action.
+  - `review-and-undo`: show what changed on a site and roll back specific changes.
+  - `bulk-maintenance`: run one operation across several sites, with a dry run first.
+
+## How it stays safe
+
+- The agent finds an operation with `operations_list`, reads its reviewed input schema with `operation_help`, and runs it through `run_read_operation` (marked read-only) or `run_write_operation` (marked destructive). Each call is checked against that operation's own schema before it reaches a site.
+- Each site keeps its own permissions, safety profile, confirmation rules and undo records. GoBuildWP never approves a change on a site's behalf.
+- Changes are recorded on the site, and undo is offered for changes the site marks reversible.
+- It does not run arbitrary commands or PHP, access the server filesystem, or handle payments.
+
+## Requirements
+
+- A free [GoBuildWP Cloud](https://app.gobuildwp.com) account.
+- The GoBuildWP plugin (1.18.8 or newer) on each WordPress site.
+
+## Setup
+
+1. Install the plugin from the Cursor Marketplace or the Antigravity Marketplace.
+   - Antigravity, from GitHub: `agy plugin install https://github.com/gobuildwp/gobuildwp-agent-plugin`
+2. When the agent first uses GoBuildWP, your browser opens GoBuildWP Cloud to sign in. Choose which sites the agent can reach and whether the connection is read-only.
+3. Ask, for example: "List my WordPress sites and check the health of each one."
+
+You can restrict or revoke the connection at any time in GoBuildWP Cloud.
+
+## Example prompts
+
+- "List my WordPress sites and check the health of each one."
+- "Show what changed on my site this week and what I can undo."
+- "Find pages on my site with missing SEO titles or meta descriptions."
+
+## Support
+
+- Docs: https://gobuildwp.com/docs
+- Email: support@gobuildwp.com
+- Privacy: https://gobuildwp.com/privacy

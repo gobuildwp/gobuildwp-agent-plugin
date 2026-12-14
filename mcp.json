@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "cloud": {
+      "url": "https://app.gobuildwp.com/mcp/agents"
+    }
+  }
+}

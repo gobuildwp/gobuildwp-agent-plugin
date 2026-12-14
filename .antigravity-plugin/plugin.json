@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gobuildwp",
+  "displayName": "GoBuildWP",
+  "version": "1.0.0",
+  "description": "Manage your WordPress sites: content, page builders, WooCommerce, SEO and site health, with recorded changes and undo.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my WordPress sites and check the health of each one",
+    "Show what changed on my site this week and what I can undo",
+    "Find pages on my site with missing SEO titles or meta descriptions"
+  ],
+  "author": {
+    "name": "GoBuildWP",
+    "url": "https://gobuildwp.com"
+  },
+  "homepage": "https://gobuildwp.com",
+  "repository": "https://github.com/gobuildwp/gobuildwp-agent-plugin",
+  "license": "Proprietary",
+  "keywords": ["wordpress", "elementor", "woocommerce", "seo", "cms", "website"]
+}
