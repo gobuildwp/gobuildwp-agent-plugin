@@ -1,6 +1,6 @@
 {
   "name": "gobuildwp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage the WordPress sites authorized in your GoBuildWP Cloud account: content, page builders, WooCommerce catalog data, SEO and site health, with recorded changes and undo.",
   "author": {
     "name": "GoBuildWP",

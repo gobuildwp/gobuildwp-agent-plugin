@@ -14,7 +14,7 @@ With it, the agent can create and edit posts and pages, work with supported page
 
 ## How it stays safe
 
-- The agent finds an operation with `operations_list`, reads its reviewed input schema with `operation_help`, and runs it through `run_read_operation` (marked read-only) or `run_write_operation` (marked destructive). Each call is checked against that operation's own schema before it reaches a site.
+- The agent finds an operation with `operations_list`, reads its reviewed input schema with `operation_help`, and runs it through `run_read_operation` (marked read-only) or `run_write_operation` (marked destructive). Each call is checked against that operation's own schema before it reaches a site. Besides the reviewed operations, `operations_list` lists the GoBuildWP Cloud tools your plan includes (names `wp_cloud_*`, such as security, SEO and site health) and, with the query `site:<site id>`, the site's own other abilities (names `wp_ext_*`, such as Rank Math, WooCommerce or FluentCRM tools). They run through the same two tools, and the site applies the same safety rules.
 - Each site keeps its own permissions, safety profile, confirmation rules and undo records. GoBuildWP never approves a change on a site's behalf.
 - Changes are recorded on the site, and undo is offered for changes the site marks reversible.
 - It does not run arbitrary commands or PHP, access the server filesystem, or handle payments.
