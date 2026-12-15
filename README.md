@@ -1,4 +1,4 @@
-# GoBuildWP
+# WordPress MCP by GoBuildWP
 
 GoBuildWP connects your AI coding agent to the WordPress sites you authorize in your GoBuildWP Cloud account. It works in Cursor and Google Antigravity.
 
