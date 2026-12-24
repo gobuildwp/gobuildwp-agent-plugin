@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "gobuildwp",
   "displayName": "GoBuildWP",
-  "version": "1.0.1",
-  "description": "Manage your WordPress sites: content, page builders, WooCommerce, SEO and site health, with recorded changes and undo.",
+  "version": "1.1.0",
+  "description": "Manage your WordPress sites: content, page builders, WooCommerce, SEO, analytics and site health, with recorded changes and undo.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "List my WordPress sites and check the health of each one",
@@ -17,5 +17,5 @@
   "homepage": "https://gobuildwp.com",
   "repository": "https://github.com/gobuildwp/gobuildwp-agent-plugin",
   "license": "Proprietary",
-  "keywords": ["wordpress", "elementor", "woocommerce", "seo", "cms", "website"]
+  "keywords": ["wordpress", "elementor", "woocommerce", "seo", "analytics", "cms", "website"]
 }
